@@ -117,9 +117,9 @@ The following major workflows were tested manually:
 
 ## 8. Screenshots and Demonstration
 
-Application screenshots are available in the `screenshots` folder.
-
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/cc410bd5-fdba-4513-b100-753789425e31" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/b47330d6-98a3-4130-80db-6e29657535f2" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/5feb4baa-28a6-4aec-b879-b26808fe576a" />
 
 
 ## 9. Known Limitations
