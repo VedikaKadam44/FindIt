@@ -52,8 +52,8 @@ The application follows a client-server architecture.
 
 ## 5. Repository Links
 
-- Frontend: [INSERT FRONTEND GITHUB LINK]
-- Backend: [INSERT BACKEND GITHUB LINK]
+- Frontend: (https://github.com/VedikaKadam44/FindIt/tree/main/frontend)
+- Backend: (https://github.com/VedikaKadam44/FindIt/tree/main/backend)
 
 ## 6. Installation and Setup
 
@@ -69,7 +69,7 @@ The application follows a client-server architecture.
 Clone the backend repository:
 
 ```bash
-git clone YOUR_BACKEND_REPOSITORY_URL
+git clone (https://github.com/VedikaKadam44/FindIt/tree/main/backend)
 cd FindIt-Backend
 npm install
 ```
@@ -87,7 +87,7 @@ npm run dev
 Clone the frontend repository:
 
 ```bash
-git clone YOUR_FRONTEND_REPOSITORY_URL
+git clone (https://github.com/VedikaKadam44/FindIt/tree/main/frontend)
 cd FindIt-Frontend
 npm install
 ```
@@ -119,7 +119,8 @@ The following major workflows were tested manually:
 
 Application screenshots are available in the `screenshots` folder.
 
-[Add your actual application screenshots here.]
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/cc410bd5-fdba-4513-b100-753789425e31" />
+
 
 ## 9. Known Limitations
 
